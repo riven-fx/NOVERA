@@ -89,6 +89,17 @@ Get-FileHash .\NOVERA-Setup-v1.0.0.exe -Algorithm SHA256
 
 ---
 
+## Поддержать проект / Support NOVERA
+
+NOVERA полностью бесплатен и без рекламы. Если лаунчер помог поднять FPS и сэкономил время — можно поддержать дальнейшую разработку (в планах Linux-версия и новые оптимизации):
+
+| Сеть / Монеты | Публичный адрес |
+|---|---|
+| **TON** (`TON` / `USDT`) | `UQDSBI_-o4evTb1XojJlrgv71DwFobbsiQHRG8dEv6788L1N` |
+| **Solana** (`SOL` / `USDC`) | `4wKs5FUodiP8vmuPe8TXP1itfoFtjvcTZDq3NJyUxBRt` |
+
+---
+
 ## Обратная связь
 
 - Поделиться своим профилем (`NOVERA1:...`) или предложить идею → **[Discussions](https://github.com/riven-fx/NOVERA/discussions)**
