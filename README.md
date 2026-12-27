@@ -2,13 +2,13 @@
 
 Нативный Windows-лаунчер с акцентом на чёткую картинку без мыла и мерцаний, стабильный FPS на видеокартах от 4 ГБ VRAM, точную телеметрию в реальном времени и автоматическую защиту сохранений.
 
-**Автор:** `riven` · **Платформа:** Windows 10 / 11 (x64) · **Релиз:** [`v1.0.0`](https://github.com/imgur108-collab/NOVERA/releases/latest)
+**Автор:** `riven` · **Платформа:** Windows 10 / 11 (x64) · **Релиз:** [`v1.0.0`](https://github.com/riven-fx/NOVERA/releases/latest)
 
 ---
 
 ## Скачать (Windows x64)
 
-Перейдите на страницу **[Releases](https://github.com/imgur108-collab/NOVERA/releases/latest)** и выберите удобный вариант:
+Перейдите на страницу **[Releases](https://github.com/riven-fx/NOVERA/releases/latest)** и выберите удобный вариант:
 
 | Файл | Описание |
 |---|---|
@@ -56,4 +56,4 @@ Get-FileHash .\NOVERA-Setup-v1.0.0.exe -Algorithm SHA256
 
 ## Обратная связь
 
-Нашли баг, хотите поделиться своим Share-кодом профиля или предложить улучшение — открывайте **[Issues](https://github.com/imgur108-collab/NOVERA/issues)**.
+Нашли баг, хотите поделиться своим Share-кодом профиля или предложить улучшение — открывайте **[Issues](https://github.com/riven-fx/NOVERA/issues)**.
